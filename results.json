@@ -1,0 +1,116 @@
+{
+  "org": "floo-org",
+  "app": "burst-bench",
+  "size": "small (1 vCPU, 512 MiB)",
+  "keep_warm_s": 0,
+  "rate_per_s_usd": 1.4583333333333333e-05,
+  "create_wall_s": 1.329,
+  "checkpoint_write": {
+    "wall_s": 1.13,
+    "cli_rc": 0,
+    "stdout": "checkpoint written\n",
+    "stderr": "",
+    "exit_code": 0,
+    "success": true,
+    "error": null
+  },
+  "timeout_trials": [
+    {
+      "wall_s": 3.825,
+      "cli_rc": 255,
+      "stdout": "starting sleep\n",
+      "stderr": "",
+      "exit_code": -1,
+      "success": false,
+      "error": {
+        "code": "SANDBOX_COMMAND_TIMED_OUT",
+        "message": "The command ran past its 3 s timeout and was ended.",
+        "suggestion": "Give it a longer --timeout, up to 1500. Read stdout and stderr in data for what it printed before it was ended."
+      },
+      "checkpoint_after": {
+        "wall_s": 0.555,
+        "cli_rc": 0,
+        "stdout": "step-3-done\n",
+        "stderr": "",
+        "exit_code": 0,
+        "success": true,
+        "error": null
+      }
+    },
+    {
+      "wall_s": 3.701,
+      "cli_rc": 255,
+      "stdout": "starting sleep\n",
+      "stderr": "",
+      "exit_code": -1,
+      "success": false,
+      "error": {
+        "code": "SANDBOX_COMMAND_TIMED_OUT",
+        "message": "The command ran past its 3 s timeout and was ended.",
+        "suggestion": "Give it a longer --timeout, up to 1500. Read stdout and stderr in data for what it printed before it was ended."
+      },
+      "checkpoint_after": {
+        "wall_s": 0.531,
+        "cli_rc": 0,
+        "stdout": "step-3-done\n",
+        "stderr": "",
+        "exit_code": 0,
+        "success": true,
+        "error": null
+      }
+    },
+    {
+      "wall_s": 3.635,
+      "cli_rc": 255,
+      "stdout": "starting sleep\n",
+      "stderr": "",
+      "exit_code": -1,
+      "success": false,
+      "error": {
+        "code": "SANDBOX_COMMAND_TIMED_OUT",
+        "message": "The command ran past its 3 s timeout and was ended.",
+        "suggestion": "Give it a longer --timeout, up to 1500. Read stdout and stderr in data for what it printed before it was ended."
+      },
+      "checkpoint_after": {
+        "wall_s": 0.552,
+        "cli_rc": 0,
+        "stdout": "step-3-done\n",
+        "stderr": "",
+        "exit_code": 0,
+        "success": true,
+        "error": null
+      }
+    }
+  ],
+  "exit_code_probe": {
+    "wall_s": 0.56,
+    "cli_rc": 7,
+    "stdout": "to stdout\n",
+    "stderr": "to stderr\n",
+    "exit_code": 7,
+    "success": false,
+    "error": {
+      "code": "SANDBOX_COMMAND_FAILED",
+      "message": "The command exited with 7.",
+      "suggestion": "Read stderr in data. A file the command was writing may be empty or missing."
+    }
+  },
+  "recovery": {
+    "wall_s": 0.505,
+    "cli_rc": 0,
+    "stdout": "499500\n",
+    "stderr": "",
+    "exit_code": 0,
+    "success": true,
+    "error": null
+  },
+  "terminate_wall_s": 1.217,
+  "terminate_rc": 0,
+  "timeout_walls_s": [
+    3.825,
+    3.701,
+    3.635
+  ],
+  "billed_exec_wall_s": 14.994,
+  "modeled_cost_usd": 0.000219
+}
